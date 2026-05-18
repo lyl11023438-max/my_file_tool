@@ -1,0 +1,15 @@
+# 忽略所有中间编译目标文件
+src/*.o
+
+# 忽略最终生成的可执行程序
+my_file_tool
+
+# 忽略测试时产生的本地大文件和日志
+test_big.txt
+my_file_tool.log
+
+# 忽略测试生成的备份目标目录
+dest_dir/
+dest_txt/
+dest_sys.txt
+dest_std.txt
